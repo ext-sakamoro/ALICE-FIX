@@ -5,6 +5,7 @@ All notable changes to ALICE-FIX will be documented in this file.
 ## [Unreleased]
 
 ### Security
+- 依存: alice-ledger を 0.4 に上げた (lock で alice-identity 5.0.0 / alice-sign 0.3.1 / alice-sync 0.10.0 を通る、alice-sign 0.3 は署名の検証を strict にした) sha2 0.11.2 は crates.io で取り下げられたので 0.11.3 にした alice-crypto・alice-db・alice-zip・alice-det-math は元の rev のまま 公開 API は変わらない
 - 依存: alice-ledger を main (alice-sync 0.9 / alice-sign 0.2) に、alice-sign を 0.2 に上げた (ed25519-dalek 3 / curve25519-dalek 5.1.0) RUSTSEC-2026-0620 (curve25519-dalek 4.x の AVX-512 backend の scalar 乗算) の版を lock から外す 鍵・署名の byte 列は同じ (alice-sign の golden で固定) alice-crypto 0.7.1・alice-identity も合わせて動いた、alice-db・alice-zip・alice-det-math は元の rev のまま
 
 ### Changed

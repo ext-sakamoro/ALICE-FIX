@@ -56,8 +56,8 @@ dependencies = [
 
 [[package]]
 name = "alice-identity"
-version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Identity?branch=main#1c0df5124d6a9fab9c850a79ecc82a2a51b8cc83"
+version = "5.0.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Identity?branch=main#7ba76ef88761d9b9a91ee3eae0428895ad863ccc"
 dependencies = [
  "alice-crypto",
  "alice-sign",
@@ -65,8 +65,8 @@ dependencies = [
 
 [[package]]
 name = "alice-ledger"
-version = "0.3.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ledger?branch=main#cf2e0515c97242f1f3aa28157323ac984ebbb048"
+version = "0.4.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ledger?branch=main#9721ec555a478b7c7ca09c0f03fe3438a11d95e8"
 dependencies = [
  "alice-sign",
  "alice-sync",
@@ -79,17 +79,17 @@ source = "git+https://github.com/ext-sakamoro/ALICE-Serial?branch=main#7899261f6
 
 [[package]]
 name = "alice-sign"
-version = "0.2.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Sign?branch=main#bb9637e2172c71d99616f61b4034ee9dc43af562"
+version = "0.3.1"
+source = "git+https://github.com/ext-sakamoro/ALICE-Sign?branch=main#69aa2e709701082b4e1c4ebcd96be385edc7716b"
 dependencies = [
  "ed25519-dalek",
- "sha2 0.11.2",
+ "sha2 0.11.3",
 ]
 
 [[package]]
 name = "alice-sync"
-version = "0.9.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Sync?branch=main#22f9374c8ef5829a3dd0dc3df487172d43540948"
+version = "0.10.0"
+source = "git+https://github.com/ext-sakamoro/ALICE-Sync?branch=main#9a3d82d3c1fa1c892196e76fcbdcdac5abaa672a"
 dependencies = [
  "alice-db",
  "alice-identity",
@@ -400,7 +400,7 @@ checksum = "6ebaa1a2bf1290ab3bfe5a7b771d050ebffab2711c19a81691c683a5144a25de"
 dependencies = [
  "curve25519-dalek",
  "ed25519",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "subtle",
  "zeroize",
 ]
@@ -898,9 +898,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.2"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures 0.3.1",
